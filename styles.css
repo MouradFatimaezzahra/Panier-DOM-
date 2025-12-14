@@ -1,0 +1,84 @@
+body{
+    background-color: lightgray;
+    align-content: center;
+    
+}
+h1{
+    color: rgb(137, 15, 64);
+    text-align: center;
+    margin-bottom: 4%;
+}
+
+#form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#nompro, #quantitepro{
+    margin-bottom: 2%;
+    height: 25px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 10px;
+}
+#btn{
+    height: 30px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(137, 15, 64);
+    color: white;
+    cursor: pointer;
+}
+#cart{
+    align-items: center;
+    display:flex;
+    flex-direction: column;
+    margin-top: 20px;
+    margin-left: 37%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid gray;
+    background-color: rgba(255, 255, 255, 0.384);
+    width: 300px;
+}
+#cart-items{
+    padding: 0;
+}
+#cart-items li{
+    border-bottom: 1px solid gray;
+    padding: 5px 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#empty-message{
+    color: red;
+    text-align: center;
+}
+#total-articles{
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#total{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+button{
+    margin-left: 5px;
+    height: 20px;
+    border-radius: 3px;
+    border: none;
+    background-color: rgb(137, 15, 64);
+    color: white;
+    cursor: pointer;
+}
